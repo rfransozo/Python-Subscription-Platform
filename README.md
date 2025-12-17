@@ -17,9 +17,9 @@ The focus is on **clean architecture**, **business-oriented modeling**, and **ex
 ## Architecture
 The system follows a **layered architecture inspired by DDD**, without overengineering:
 
-domain → business rules and entities
-application → use cases and orchestration
-infrastructure → database, auth, and web frameworks
+- domain → business rules and entities
+- application → use cases and orchestration
+- infrastructure → database, auth, and web frameworks
 
 This separation allows:
 - Business logic to remain framework-agnostic
